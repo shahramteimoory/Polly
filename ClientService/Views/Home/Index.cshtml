@@ -1,0 +1,18 @@
+﻿@using ClientService.Models.Services
+@model List<WeatherDto>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+@foreach (var item in Model)
+{
+    <h6>@item.date</h6>
+    <h6>@item.temperatureC</h6>
+    <h6>@item.temperatureF</h6>
+    <h6>@item.summary</h6>
+    <hr />
+}
